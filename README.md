@@ -59,9 +59,9 @@ Welcome to my GitHub profile! Here you'll find my projects, experiments, and con
 
 ## 📈 GitHub Stats
 
-![YOUZYX's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUZYX&show_icons=true&theme=default)
+![YOUZYX's GitHub stats](https://github-stats-extended.vercel.app/api?username=YOUZYX&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUZYX&layout=compact&theme=default)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YOUZYX&layout=compact&theme=default)
 
 ## 🎯 Current Focus Areas
 
